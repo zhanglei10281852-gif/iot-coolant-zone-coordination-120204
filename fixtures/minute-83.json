@@ -1,0 +1,116 @@
+{
+  "running": [
+    {
+      "rack": "r11",
+      "path": [
+        "sA"
+      ]
+    },
+    {
+      "rack": "r16",
+      "path": [
+        "sA",
+        "sY"
+      ]
+    },
+    {
+      "rack": "r27",
+      "path": [
+        "sX"
+      ]
+    }
+  ],
+  "maintenance": [
+    {
+      "pump": "pB",
+      "t0": 60,
+      "t1": 220,
+      "availableLpm": 48
+    }
+  ],
+  "observations": [
+    {
+      "t": 81,
+      "device": "r3",
+      "kind": "wet",
+      "cm": 151,
+      "errorCm": 9
+    },
+    {
+      "t": 82,
+      "device": "sA",
+      "kind": "pressure",
+      "deltaKPa": 8,
+      "quality": "stable"
+    },
+    {
+      "t": 83,
+      "device": "sY",
+      "kind": "pressure",
+      "deltaKPa": 2,
+      "quality": "calibrating"
+    },
+    {
+      "t": 92,
+      "device": "vB",
+      "kind": "position",
+      "percent": 100,
+      "boot": 4,
+      "seq": 7
+    },
+    {
+      "t": 94,
+      "device": "sB",
+      "kind": "flow",
+      "lpm": 0,
+      "quality": "stable"
+    },
+    {
+      "t": 100,
+      "device": "vA",
+      "kind": "contact",
+      "state": "between",
+      "boot": 2,
+      "seq": 20
+    },
+    {
+      "t": 108,
+      "device": "sA",
+      "kind": "flow",
+      "lpm": 16,
+      "quality": "stable"
+    },
+    {
+      "t": 115,
+      "device": "sY",
+      "kind": "pressure",
+      "deltaKPa": 1,
+      "quality": "stable"
+    },
+    {
+      "t": 117,
+      "device": "sX",
+      "kind": "flow",
+      "lpm": 27,
+      "quality": "stable"
+    },
+    {
+      "t": 124,
+      "device": "r11",
+      "kind": "coldplate-flow",
+      "lpm": 0,
+      "quality": "stable"
+    }
+  ],
+  "work": [
+    {
+      "order": "m-pB-38",
+      "scope": [
+        "pB"
+      ],
+      "startT": 60,
+      "endT": 220,
+      "interruptible": true
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "pumps": [
+    {
+      "id": "pA",
+      "lpm": 95
+    },
+    {
+      "id": "pB",
+      "lpm": 85
+    }
+  ],
+  "segments": [
+    {
+      "id": "sA",
+      "pump": "pA",
+      "capacityLpm": 70,
+      "valve": "vA",
+      "stableWhenLiveKPa": [
+        17,
+        24
+      ]
+    },
+    {
+      "id": "sB",
+      "pump": "pB",
+      "capacityLpm": 45,
+      "valve": "vB",
+      "stableWhenLiveKPa": [
+        9,
+        19
+      ]
+    },
+    {
+      "id": "sX",
+      "pump": "pB",
+      "capacityLpm": 48,
+      "valve": "vX",
+      "stableWhenLiveKPa": [
+        9,
+        19
+      ]
+    },
+    {
+      "id": "sY",
+      "pump": "pA",
+      "capacityLpm": 38,
+      "valve": "vY",
+      "stableWhenLiveKPa": [
+        9,
+        19
+      ]
+    }
+  ],
+  "trays": [
+    {
+      "rope": "r3",
+      "positions": [
+        {
+          "segment": "sA",
+          "fromCm": 110,
+          "toCm": 165
+        },
+        {
+          "segment": "sY",
+          "fromCm": 146,
+          "toCm": 215
+        }
+      ]
+    }
+  ],
+  "racks": [
+    {
+      "id": "r11",
+      "paths": [
+        [
+          "sA"
+        ],
+        [
+          "sB",
+          "sX"
+        ]
+      ],
+      "normalLpm": 23,
+      "minLpm": 22,
+      "maxGapSeconds": 6
+    },
+    {
+      "id": "r16",
+      "paths": [
+        [
+          "sA",
+          "sY"
+        ],
+        [
+          "sB"
+        ]
+      ],
+      "normalLpm": 29,
+      "minLpm": 13,
+      "maxGapSeconds": 25
+    },
+    {
+      "id": "r27",
+      "paths": [
+        [
+          "sX"
+        ],
+        [
+          "sY"
+        ]
+      ],
+      "normalLpm": 28,
+      "minLpm": 19,
+      "maxGapSeconds": 16
+    }
+  ],
+  "valves": [
+    {
+      "id": "vA",
+      "protocol": "end-stop",
+      "openingSeconds": 8
+    },
+    {
+      "id": "vB",
+      "protocol": "encoded",
+      "openingSeconds": 4
+    },
+    {
+      "id": "vX",
+      "protocol": "encoded",
+      "openingSeconds": 4
+    },
+    {
+      "id": "vY",
+      "protocol": "end-stop",
+      "openingSeconds": 8
+    }
+  ]
+}
