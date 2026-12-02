@@ -10,6 +10,8 @@
 
 ## 资料
 
-`fixtures/circuit.json`、`fixtures/minute-83.json`。
+`fixtures/circuit.json`、`fixtures/minute-83.json`、`fixtures/return-loop.json`。
 
 容量以升/分记。每条候选 paths 表示一次供液经过的管段，泵与管段分别限流。示例里通常不把不同供液源当成等效读数，入口流量和各冷板实际可用流量是两类测点。漏绳区段的卷尺范围可能重叠，wet 带中心点和误差，不代表唯一来源。encoded 阀发开度，end-stop 阀只报告端点和端点间位置，重连会报告 boot 与该次启动的 seq。minute-83 目录资料用处置班的相对秒。 stableWhenLiveKPa 是该管段在正常供液区间的校验范围，非供液状态本身会改变压差。openingSeconds 是模拟阀的标称打开时长，不能用来替代实际回证。 startBy 是本班要求开始整改的最晚相对秒，confirmWithinSeconds 从设备接受现场命令开始计算，validProbeSeconds 是管段独立复查在当前接法下的记录有效期。
+
+return-loop.json 描述制冷库存和回水拓扑。储液 usableKj 来自换热控制器，reserveKj 为已经留给应急回路的冷量。泵读数和柜端状态用各自 boot、seq。loop-return 的 lpm 针对监测回水。

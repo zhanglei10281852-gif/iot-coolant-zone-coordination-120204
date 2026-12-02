@@ -1,0 +1,130 @@
+{
+  "reserve": {
+    "id": "HX-3",
+    "reserveKj": 710,
+    "minReturnC": 13,
+    "rechargeRate": [
+      5,
+      13
+    ]
+  },
+  "returns": [
+    {
+      "id": "ret-main",
+      "feeds": [
+        "sA",
+        "sY"
+      ],
+      "normalC": [
+        18,
+        24
+      ],
+      "valve": "vr"
+    },
+    {
+      "id": "ret-b",
+      "feeds": [
+        "sB",
+        "sX"
+      ],
+      "normalC": [
+        18,
+        25
+      ],
+      "valve": "vb2"
+    }
+  ],
+  "rackHeat": [
+    {
+      "rack": "r11",
+      "watts": [
+        4600,
+        9200
+      ],
+      "localAck": "plate-flow"
+    },
+    {
+      "rack": "r16",
+      "watts": [
+        2700,
+        7100
+      ],
+      "localAck": "throttle-state"
+    },
+    {
+      "rack": "r27",
+      "watts": [
+        5700,
+        11200
+      ],
+      "localAck": "plate-flow"
+    }
+  ],
+  "observations": [
+    {
+      "t": 133,
+      "device": "HX-3",
+      "kind": "heat-store",
+      "usableKj": [
+        790,
+        1200
+      ],
+      "boot": 6,
+      "seq": 18
+    },
+    {
+      "t": 137,
+      "device": "ret-main",
+      "kind": "loop-return",
+      "lpm": 14,
+      "returnC": 29,
+      "boot": 2,
+      "seq": 80
+    },
+    {
+      "t": 139,
+      "device": "r16",
+      "kind": "throttle-refused",
+      "reason": "running-restore",
+      "boot": 4,
+      "seq": 62
+    },
+    {
+      "t": 144,
+      "device": "ret-main",
+      "kind": "sensor-boot",
+      "boot": 3,
+      "seq": 0
+    },
+    {
+      "t": 146,
+      "device": "ret-main",
+      "kind": "loop-return",
+      "lpm": 13,
+      "returnC": 29.5,
+      "boot": 2,
+      "seq": 81
+    },
+    {
+      "t": 161,
+      "device": "ret-main",
+      "kind": "loop-return",
+      "lpm": 0,
+      "returnC": 24,
+      "boot": 3,
+      "seq": 5
+    }
+  ],
+  "limits": [
+    {
+      "zone": "north",
+      "maxProbeSeconds": 15,
+      "actionUntilT": 154
+    },
+    {
+      "zone": "south",
+      "maxProbeSeconds": 20,
+      "actionUntilT": 174
+    }
+  ]
+}

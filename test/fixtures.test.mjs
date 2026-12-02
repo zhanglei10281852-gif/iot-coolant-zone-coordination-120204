@@ -21,3 +21,12 @@ test('漏绳记录覆盖两条相交的候选区段', () => {
   assert.equal(tray.positions.filter(p => wet.cm + wet.errorCm >= p.fromCm && wet.cm - wet.errorCm <= p.toCm).length, 2);
   assert(snapshot.observations.some(o => o.quality === 'calibrating'));
 });
+const extra = await read('return-loop.json');
+test('附加运行资料中的设备和时间可相互核对', () => {
+  const reboot = extra.observations.find(item => item.kind === 'sensor-boot');
+  const late = extra.observations.find(item => item.t > reboot.t && item.boot < reboot.boot);
+  assert.equal(late.device, reboot.device);
+  assert(late.lpm > 0);
+  const inventory = extra.observations.find(item => item.device === extra.reserve.id);
+  assert(inventory.usableKj[0] > extra.reserve.reserveKj);
+});
