@@ -109,7 +109,7 @@
           "sY"
         ]
       ],
-      "normalLpm": 28,
+      "normalLpm": 26,
       "minLpm": 19,
       "maxGapSeconds": 16
     }

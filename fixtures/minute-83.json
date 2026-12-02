@@ -100,6 +100,14 @@
       "kind": "coldplate-flow",
       "lpm": 0,
       "quality": "stable"
+    },
+    {
+      "t": 131,
+      "device": "sY",
+      "kind": "isolation-probe",
+      "quality": "stable",
+      "leakObserved": false,
+      "probeDurationSeconds": 12
     }
   ],
   "work": [
@@ -112,5 +120,10 @@
       "endT": 220,
       "interruptible": true
     }
-  ]
+  ],
+  "limits": {
+    "startBy": 148,
+    "confirmWithinSeconds": 25,
+    "validProbeSeconds": 30
+  }
 }
